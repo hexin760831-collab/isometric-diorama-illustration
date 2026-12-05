@@ -9,6 +9,16 @@
 - **浮空微缩切片**：自动剔除杂乱背景和天空，将主体提炼到一块干净的 3/4 等距地形/室内剖面底座上。
 - **手绘杂志质感**：深棕细墨线勾边 + 低饱和度柔和扁平/水粉平涂上色，保留光影细节（如树影斑驳、丁达尔光束），告别塑料感 3D 渲染。
 - **高级留白排版**：暖米白纸感底色（`#F8F6F0`），底部自动匹配居中衬线体大标题与副标题（支持自定义中英文、去编号或纯图无字）。
+## 效果展示（原图 vs 插画）
+
+| 实景原图 | 等距微缩插画效果 |
+| :---: | :---: |
+| <img src="./images/before_1.jpg" width="320" /> | <img src="./images/after_1.jpg" width="320" /> |
+| <img src="./images/before_2.jpg" width="320" /> | <img src="./images/after_2.jpg" width="320" /> |
+| <img src="./images/before_3.jpg" width="320" /> | <img src="./images/after_3.jpg" width="320" /> |
+| <img src="./images/before_4.jpg" width="320" /> | <img src="./images/after_4.jpg" width="320" /> |
+| <img src="./images/before_5.jpg" width="320" /> | <img src="./images/after_5.jpg" width="320" /> |
+| <img src="./images/before_6.jpg" width="320" /> | <img src="./images/after_6.jpg" width="320" /> |
 
 ## 各平台使用方法
 
